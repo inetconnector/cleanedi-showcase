@@ -40,7 +40,7 @@
 
 ```bash
 # 1. Clone this showcase repository
-git clone https://github.com/inetconnector/cleanedi-showcase.git
+git clone https://github.com/renderlabels/cleanedi-showcase.git
 cd cleanedi-showcase
 
 # 2. Download the official multi-architecture SDK archive from renderlabels.com
@@ -91,4 +91,4 @@ See [docs/ARCHITECTURE.md](./docs/ARCHITECTURE.md) for integration details.
 - **Showcase Demo Code in this Repo:** MIT License ([LICENSE](./LICENSE))
 - **Commercial SDK Binaries & 14-Day Trial Key:** https://renderlabels.com/pricing.html
 - **CycloneDX 1.6 SBOM:** https://renderlabels.com/sbom/cleanedi-1.0.0.cdx.json
-- **Umbrella Suite Hub (All 12 SDKs):** https://github.com/inetconnector/renderlabels-suite-showcase
+- **Umbrella Suite Hub (All 12 SDKs):** https://github.com/renderlabels/renderlabels-suite-showcase
